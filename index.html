@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIG Bank Sampah</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <nav id="sidebar">
+        <div class="sidebar-header">
+          <h3>SIG Sampah</h3>
+          <button id="theme-toggle" title="Ganti Tema">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+        <ul class="list-unstyled components">
+          <li>
+            <a href="#" id="link-home" class="active"><i class="fas fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="#" id="link-map"><i class="fas fa-map-marked-alt"></i> Peta Sebaran</a>
+          </li>
+          <li>
+            <a href="#" id="link-info"><i class="fas fa-info-circle"></i> Info Project</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div id="content">
+        <div id="map"></div>
+
+        <div id="page-home" class="page-overlay">
+          <div class="animated-bg-shape shape-1"></div>
+          <div class="animated-bg-shape shape-2"></div>
+          
+          <div class="container glass-card">
+            <h1>Pemetaan Persebaran Bank Sampah</h1>
+            <h2>Menuju Pengelolaan Sampah Berkelanjutan</h2>
+            <p class="lead">Sistem Informasi Geografis untuk memantau kondisi dan lokasi bank sampah.</p>
+            <hr>
+            <div class="features-grid">
+               <div class="feature-item">
+                 <i class="fas fa-map-location-dot"></i>
+                 <p>Lokasi Akurat</p>
+               </div>
+               <div class="feature-item">
+                 <i class="fas fa-leaf"></i>
+                 <p>Data Operasional</p>
+               </div>
+               <div class="feature-item">
+                 <i class="fas fa-chart-pie"></i>
+                 <p>Analisis Spasial</p>
+               </div>
+            </div>
+            <button id="btn-start" class="btn-modern">Mulai Jelajahi Peta <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <div id="page-info" class="page-overlay hidden">
+          <div class="container glass-card">
+            <h2><i class="fas fa-info-circle"></i> Tentang Proyek</h2>
+            <p>Dikembangkan sebagai bagian dari penelitian tugas akhir/skripsi.</p>
+            <ul class="info-list">
+                <li><strong>Judul Lengkap:</strong> Pemetaan Persebaran dan Kondisi Bank Sampah sebagai Upaya Pengelolaan Sampah Berkelanjutan.</li>
+                <li><strong>Teknologi:</strong> OpenLayers (Web GIS), Vite (Build Tool), JavaScript Modern.</li>
+                <li><strong>Tujuan:</strong> Menyediakan data spasial terbuka mengenai infrastruktur pengelolaan sampah berbasis masyarakat.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
